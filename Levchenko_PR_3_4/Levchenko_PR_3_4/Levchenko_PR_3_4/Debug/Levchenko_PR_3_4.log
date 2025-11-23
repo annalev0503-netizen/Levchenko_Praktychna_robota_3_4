@@ -1,0 +1,6 @@
+﻿  MyForm1.cpp
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4\Levchenko_PR_3_4\MyForm1.h(160,11): warning C4244: '=': conversion from 'double' to 'int', possible loss of data
+  .NETFramework,Version=v4.8.AssemblyAttributes.cpp
+  Generating Code...
+  MyForm1.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  Levchenko_PR_3_4.vcxproj -> C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4\Debug\Levchenko_PR_3_4.exe

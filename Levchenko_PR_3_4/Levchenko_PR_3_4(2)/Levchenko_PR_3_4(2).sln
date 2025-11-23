@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34902.97
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Levchenko_PR_3_4(2)", "Levchenko_PR_3_4(2)\Levchenko_PR_3_4(2).vcxproj", "{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Debug|x64.ActiveCfg = Debug|x64
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Debug|x64.Build.0 = Debug|x64
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Debug|x86.ActiveCfg = Debug|Win32
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Debug|x86.Build.0 = Debug|Win32
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Release|x64.ActiveCfg = Release|x64
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Release|x64.Build.0 = Release|x64
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Release|x86.ActiveCfg = Release|Win32
+		{A5EE2DF7-60DE-47F1-90DE-A4688B3DC8AF}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3DC1E89C-5927-43E3-8729-AC920482044D}
+	EndGlobalSection
+EndGlobal

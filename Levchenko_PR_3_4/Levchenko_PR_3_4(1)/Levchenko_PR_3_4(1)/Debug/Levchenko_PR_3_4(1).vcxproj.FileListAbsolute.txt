@@ -1,0 +1,3 @@
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4(1)\Levchenko_PR_3_4(1)\Debug\Levchenko_PR_3_4(1).vcxproj.AssemblyReference.cache
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4(1)\Levchenko_PR_3_4(1)\Debug\LevchenkoPR341.MyForm.resources
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4(1)\Levchenko_PR_3_4(1)\Debug\Levchenko_PR_3_4(1).vcxproj.GenerateResource.cache

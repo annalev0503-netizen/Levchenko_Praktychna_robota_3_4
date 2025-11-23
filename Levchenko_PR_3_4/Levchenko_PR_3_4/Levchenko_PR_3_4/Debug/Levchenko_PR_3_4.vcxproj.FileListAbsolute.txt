@@ -1,0 +1,5 @@
+C:\Users\serhii\Desktop\Levchenko_PR_3_4\Levchenko_PR_3_4\Debug\LevchenkoPR34.MyForm1.resources
+C:\Users\serhii\Desktop\Levchenko_PR_3_4\Levchenko_PR_3_4\Debug\Levchenko_PR_3_4.vcxproj.GenerateResource.cache
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4\Levchenko_PR_3_4\Debug\Levchenko_PR_3_4.vcxproj.AssemblyReference.cache
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4\Levchenko_PR_3_4\Debug\LevchenkoPR34.MyForm1.resources
+C:\Users\serhii\Desktop\PR_3\Levchenko_PR_3_4\Levchenko_PR_3_4\Debug\Levchenko_PR_3_4.vcxproj.GenerateResource.cache
